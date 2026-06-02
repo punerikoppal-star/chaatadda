@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Puneri Amrutalya Menu</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      background:#788262;
+      font-family:'Poppins',sans-serif;
+      padding:30px 15px;
+      color:#1f1f1f;
+    }
+
+    .menu-container{
+      width:100%;
+      max-width:1000px;
+      margin:auto;
+
+      background:#faf8f1;
+
+      border-radius:20px;
+
+      padding:50px 35px;
+
+      box-shadow:0 10px 35px rgba(0,0,0,0.08);
+    }
+
+    /* HEADER */
+
+    .logo-section{
+      text-align:center;
+      margin-bottom:20px;
+    }
+
+    .logo{
+      width:120px;
+      margin-bottom:15px;
+    }
+
+    .brand-name{
+      font-family:'Cormorant Garamond',serif;
+      font-size:72px;
+      line-height:72px;
+      color:#173d2b;
+      font-weight:700;
+    }
+
+    .tagline{
+      margin-top:10px;
+      letter-spacing:4px;
+      font-size:16px;
+      color:#aa8c45;
+    }
+
+    /* MENU TITLE */
+
+    .menu-title{
+      text-align:center;
+      margin:45px 0;
+
+      font-family:'Cormorant Garamond',serif;
+      font-size:62px;
+
+      color:#173d2b;
+
+      position:relative;
+    }
+
+    .menu-title::before,
+    .menu-title::after{
+      content:"";
+      width:110px;
+      height:2px;
+      background:#5f9366;
+
+      position:absolute;
+      top:50%;
+    }
+
+    .menu-title::before{
+      left:120px;
+    }
+
+    .menu-title::after{
+      right:120px;
+    }
+
+    /* CATEGORY */
+
+    .category{
+      margin-bottom:45px;
+    }
+
+    .category-title{
+      width:320px;
+      margin:0 auto 25px;
+
+      text-align:center;
+
+      background:#dde4cf;
+
+      padding:12px;
+
+      font-size:38px;
+
+      font-family:'Cormorant Garamond',serif;
+
+      color:#173d2b;
+
+      clip-path:polygon(
+      8% 0%,
+      92% 0%,
+      100% 50%,
+      92% 100%,
+      8% 100%,
+      0% 50%
+      );
+    }
+
+    /* MENU ITEMS */
+
+    .menu-list{
+      list-style:none;
+      width:100%;
+    }
+
+    .menu-item{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+
+      padding:12px 0;
+
+      border-bottom:1px dashed #d8d8d8;
+
+      font-size:26px;
+    }
+
+    .item-left{
+      display:flex;
+      align-items:center;
+      gap:12px;
+    }
+
+    .diamond{
+      color:#66782b;
+      font-size:16px;
+    }
+
+    .price{
+      font-weight:600;
+    }
+
+    /* FOOTER */
+
+    .footer{
+      margin-top:50px;
+      text-align:center;
+
+      font-family:'Cormorant Garamond',serif;
+
+      font-size:40px;
+
+      color:#173d2b;
+    }
+
+    /* MOBILE */
+
+    @media(max-width:768px){
+
+      .menu-container{
+        padding:35px 20px;
+      }
+
+      .brand-name{
+        font-size:48px;
+        line-height:50px;
+      }
+
+      .menu-title{
+        font-size:44px;
+      }
+
+      .menu-title::before,
+      .menu-title::after{
+        display:none;
+      }
+
+      .category-title{
+        width:240px;
+        font-size:30px;
+      }
+
+      .menu-item{
+        font-size:18px;
+      }
+
+      .footer{
+        font-size:28px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="menu-container">
+
+    <!-- LOGO -->
+
+    <div class="logo-section">
+
+      <!-- Replace with your logo -->
+      <img src="logo.png" class="logo" alt="Logo">
+
+      <div class="brand-name">
+        Puneri <br>
+        Amruttulya
+      </div>
+
+      <div class="tagline">
+        HAPPINESS IN EVERY CUP...
+      </div>
+
+    </div>
+
+    <!-- MENU TITLE -->
+
+    <div class="menu-title">
+      MENU
+    </div>
+
+    <!-- TEA -->
+
+    <div class="category">
+
+      <div class="category-title">
+        Tea
+      </div>
+
+      <ul class="menu-list">
+
+        <li class="menu-item">
+          <div class="item-left">
+            <span class="diamond">◆</span>
+            Special Tea
+          </div>
+          <div class="price">12/-</div>
+        </li>
+
+        <li class="menu-item">
+          <div class="item-left">
+            <span class="diamond">◆</span>
+            Jaggery Tea
+          </div>
+          <div class="price">20/-</div>
+        </li>
+
+        <li class="menu-item">
+          <div class="item-left">
+            <span class="diamond">◆</span>
+            Black Tea
+          </div>
+          <div class="price">20/-</div>
+        </li>
+
+        <li class="menu-item">
+          <div class="item-left">
+            <span class="diamond">◆</span>
+            Sugar Free Tea
+          </div>
+          <div class="price">20/-</div>
+        </li>
+
+        <li class="menu-item">
+          <div class="item-left">
+            <span class="diamond">◆</span>
+            Hot Lemon Tea
+          </div>
+          <div class="price">20/-</div>
+        </li>
+
+        <li class="menu-item">
+          <div class="item-left">
+            <span class="diamond">◆</span>
+            Green Tea
+          </div>
+          <div class="price">20/-</div>
+        </li>
+
+        <li class="menu-item">
+          <div class="item-left">
+            <span class="diamond">◆</span>
+            Chocolate Tea
+          </div>
+          <div class="price">20/-</div>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <!-- COFFEE -->
+
+    <div class="category">
+
+      <div class="category-title">
+        Coffee
+      </div>
+
+      <ul class="menu-list">
+
+        <li class="menu-item">
+          <div class="item-left">
+            <span class="diamond">◆</span>
+            Hot Coffee
+          </div>
+          <div class="price">20/-</div>
+        </li>
+
+        <li class="menu-item">
+          <div class="item-left">
+            <span class="diamond">◆</span>
+            Black Coffee
+          </div>
+          <div class="price">20/-</div>
+        </li>
+
+        <li class="menu-item">
+          <div class="item-left">
+            <span class="diamond">◆</span>
+            Jaggery Coffee
+          </div>
+          <div class="price">20/-</div>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <!-- IMMUNITY BOOSTER -->
+
+    <div class="category">
+
+      <div class="category-title">
+        Immunity Booster
+      </div>
+
+      <ul class="menu-list">
+
+        <li class="menu-item">
+          <div class="item-left">
+            <span class="diamond">◆</span>
+            Hot Immunity Booster
+          </div>
+          <div class="price">20/-</div>
+        </li>
+
+      </ul>
+
+    </div>
+
+    <!-- COLD DRINKS -->
+
+    <div class="category">
+
+      <div class="category-title">
+        Cold Drinks
+      </div>
+
+      <ul class="menu-list">
+
+        <li class="menu-item">
+          <div class="item-left">
+            <span class="diamond">◆</span>
+            Cold Coffee
+          </div>
+          <div class="price">40/-</div>
+        </li>
+
+        <li class="menu-item">
+          <div class="item-left">
+            <span class="diamond">◆</span>
+            Nimbu Pani
+          </div>
+          <div class="price">20/-</div>
+        </li>
+
+        <li class="menu-item">
+          <div class="item-left">
+            <span class="diamond">◆</span>
+            Keshar Badam Milk Shake
+          </div>
+          <div class="price">40/-</div>
+        </li>
+
+        <li class="menu-item">
+  <div class="item-left">
+    <span class="diamond">◆</span>
+    <span>Ice Tea</span>
+  </div>
+
+  <div class="price">20/-</div>
+</li>
+
+        <li class="menu-item">
